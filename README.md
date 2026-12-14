@@ -6,6 +6,18 @@ The importance of species diversity and harvest frequency on production yield of
 2. Are species identity and interaction effects altered by the number of cuts within a year?
 3. What grassland community design and cutting regime is recommended to maximize annual yield in Iceland over a three year time period?
 
+## Requirements
+* DImodels
+* DImodelsVis
+* readr
+* tidyverse
+* statsr
+* gridExtra
+* MASS
+* car
+* nlme
+* lme4
+
 ## Experiment Design
 - Location: Iceland
 - Species: 2 Grasses (_Phleum pratense_, _Poa pratensis_) and 2 Legumes (_Trifolium pratense_, _Trifolium rapens_)
@@ -17,7 +29,10 @@ The importance of species diversity and harvest frequency on production yield of
 - Duration: 3 years
 - Biomass yield from each harvest is recorded in tons per hectare (t ha<sup>-1</sup>)
 
-## Data Manipulation
+## Data
+- Download [Agrodiversity-Study-Biomass_Iceland_a.csv](https://github.com/julien-b-marlatt/master-thesis/blob/main/Data/Agrodiversity-Study-Biomass_Iceland_a.csv)
+
+## Data Processing
 
 ### Created new fields:
 - Total annual yield (response variable) was calculated by summing the yield per harvest per year for each plot
