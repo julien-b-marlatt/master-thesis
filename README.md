@@ -1,5 +1,5 @@
 # master-thesis
-The importance of species diversity and harvest frequency on production yield of intensive agricultural grasslands in Iceland
+The importance of species diversity and harvest frequency on the production yield of intensive agricultural grasslands in Iceland
 
 ## Research Questions
 1. How do species identity and interaction effects differ in their contributions to annual yield over a three year time period?
@@ -27,7 +27,7 @@ The importance of species diversity and harvest frequency on production yield of
     - 30 plots - Low frequency cutting: 2x/year
     - 18 plots - High frequency cutting: 3x/year
 - Duration: 3 years
-- Biomass yield from each harvest is recorded in tons per hectare (t ha<sup>-1</sup>)
+- Biomass yield for each plot's harvest is recorded in tons per hectare (t ha<sup>-1</sup>)
 
 ## Data
 - Download [Agrodiversity-Study-Biomass_Iceland_a.csv](https://github.com/julien-b-marlatt/master-thesis/blob/main/Data/Agrodiversity-Study-Biomass_Iceland_a.csv)
@@ -38,7 +38,7 @@ The importance of species diversity and harvest frequency on production yield of
 - Total annual yield (response variable) was calculated by summing the yield per harvest per year for each plot
 
 ### Validated/updated data types:
-- Treatment, blocking, and year number of harvest variables are set as factors
+- Covariates for treatment, blocking, and year number of harvest are set as factors
 
 ### Created new data frames
 - For θ<sub>k</sub> estimation, create and use new data frames for each individual year (k) of harvests
@@ -59,7 +59,7 @@ The importance of species diversity and harvest frequency on production yield of
 
 -> _if best fit covariance structure changes, repeat step 1 with new covariance structure_
 
-### Step 3: Test θ = 1
+### Step 3: Test θ<sub>k</sub> = 1
 1. Selected model from step 2 is fitted to each year individually with theta as an unknown coefficient
 2. Fit the new models using ML estimation
 3. Test H<sub>0</sub>: θ<sub>k</sub> = 1 via LRT
