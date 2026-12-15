@@ -6,7 +6,7 @@ The importance of species diversity and harvest frequency on production yield of
 2. Are species identity and interaction effects altered by the number of cuts within a year?
 3. What grassland community design and cutting regime is recommended to maximize annual yield in Iceland over a three year time period?
 
-## Requirements
+## Libraries used
 * DImodels
 * DImodelsVis
 * readr
